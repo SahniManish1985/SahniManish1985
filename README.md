@@ -1,43 +1,22 @@
-# Manish Sahni | AI Initiative Leader & Strategic Technology Architect
+### Hi, I'm Manish Sahni 👋
+**Technical Program & AI Product Leader | Hyperscale Cloud, Regulated FinTech & 0-to-1 AI Builder (Ireland)**
 
-**Ireland | PMP | Certified AWS Solutions Architect | Certified SAFe® 5 Agilist | CSM**
-
-Strategic Technology Leader with over **16 years of experience** orchestrating high-velocity engineering squads across **Cloud-Native, DevOps, and GenAI** ecosystems. Expert in bridging the gap between executive strategy and technical execution to ship secure, enterprise-grade AI and infrastructure solutions.
-
----
-
-### 🤖 Agentic AI & GenAI Focus
-*Currently completing an AI Apprenticeship with Cambridge Spark, UK (2025)*
-
-* **Multi-Agent Marketing Orchestrator:** Developed a multi-agent system using **Python, LangChain, and CrewAI** for autonomous sentiment analysis and competitor benchmarking.
-* **Precision RAG Implementation:** Integrated **Pinecone Vector Databases** for semantic search, significantly increasing accuracy in matching marketing assets to profiles.
-* **Modern AI Tech Stack:** Specializing in LangGraph, LangChain, MCP, CrewAI, and Python-focused AI/ML.
-
-### ☁️ Cloud & Infrastructure Excellence
-* **AWS Architect:** Expert in architecting multi-tenant, cloud-native landscapes and automated Infrastructure-as-Code (IaC) models using **Terraform**.
-* **Kubernetes (EKS):** Led the deployment and administration of Amazon EKS clusters, optimizing compute costs via Fargate and HPA scaling.
-* **CI/CD & DevOps:** Engineered end-to-end **Jenkins Pipelines** (Groovy) for Docker-based microservices and versioned image management.
-
-### 👔 Leadership & Agile Governance
-* **Agile Orchestration:** 16+ years of leadership, facilitating core Scrum ceremonies and serving as the primary liaison between engineering and executive levels.
-* **Risk Management:** Expert in the **ROAM/RAID** framework, ensuring transparency through executive-level KPIs and RAG indicators.
-* **Stakeholder Alignment:** Proven capability to translate complex client business needs into operational requirements and high-value product backlogs.
+18+ years of experience leading multi-workstream cloud infrastructure programs, enterprise SaaS transformations, and AI/ML product deliveries across Ireland and global markets (**Astreya/Cognizant supporting Google**, **Fiserv**, **GlobalLogic**, **Accenture**).
 
 ---
 
-### 🛠️ Technical Toolkit
-| Category | Skills |
-| :--- | :--- |
-| **AI/ML** | LangGraph, LangChain, CrewAI, Python, RAG, Pinecone, MCP |
-| **Cloud/DevOps** | AWS (Architect), GCP, Kubernetes (EKS), Terraform, Jenkins, Docker, Helm |
-| **Backend/Data** | Java (Spring/Microservices), REST APIs, SQL, Power BI, ETL/ELT |
-| **Agile Tools** | Jira, Rally, Confluence, CA Clarity PPM, MS Project |
+### 🚀 Featured 0-to-1 AI & FinTech Product: Wealth Meridian
+An AI Irish Tax & Wealth Co-Pilot built for retail investors in the Republic of Ireland to eliminate cross-border LLM tax hallucinations (8-year ETF Deemed Disposal, €1,270 CGT exemption, FIFO rules) and forecast monthly investable surplus privately.
+
+* 🌐 **Live Production App (v1.1):** [wealth-meridian-copilot.vercel.app](https://wealth-meridian-copilot-estnbbr7x-wealth-meridian.vercel.app/)
+* 📄 **Full PRD (v3.0) & Architecture:** [View Repository & Docs](https://github.com/SahniManish1985/wealth-meridian-copilot)
+* 🔒 **Privacy-by-Design:** 100% browser-executed client-side cashflow & Revolut/bank CSV forecaster (Exponential Smoothing $\alpha = 0.55$) with zero server-side PII storage.
+* 🎯 **AI Quality:** Grounded in Irish Revenue Tax & Duty Manuals; benchmarked on a 25-case golden evaluation suite ($\ge 96\%$ factual faithfulness, $0\%$ UK ISA leakage).
 
 ---
 
-### 📫 Let's Connect
-* **Email:** manish.sahni.85@gmail.com
-* **Location:** Ireland
-* **Certifications:** PMP, AWS Solution Architect, SAFe 5 Agilist, GCP DCL, CSM
+### 🛠️ Core Focus & Stack
+* **Product & Program Leadership:** 0-to-1 Discovery, PRD Authoring, MoSCoW Prioritization, SAFe 5 / Scrum, RAID Governance, Multi-Squad Leadership (20+ Engineers)
+* **AI, Cloud & Analytics:** RAG Pipelines, Prompt Guardrails & LLM Evals, AWS Solutions Architect (SAA), SQL, Power BI, React / TypeScript / Vercel
 
-"Bridging the gap between engineering excellence and business value."
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/manishsahni1985) • `manish.1985.sahni@gmail.com`
